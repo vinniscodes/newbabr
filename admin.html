@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Painel da Barbearia</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Painel do Administrador</h1>
+  </header>
+
+  <main>
+    <section id="gestao-servicos">
+      <h2>Gestão de Serviços</h2>
+      <input type="text" id="servico" placeholder="Nome do serviço" />
+      <input type="number" id="duracao" placeholder="Duração (min)" />
+      <input type="number" id="preco" placeholder="Preço (R$)" />
+      <button onclick="adicionarServico()">Adicionar Serviço</button>
+      <ul id="servicos-cadastrados"></ul>
+    </section>
+
+    <section id="agenda">
+      <h2>Agenda</h2>
+      <div id="calendario-agenda"></div>
+    </section>
+
+    <section id="clientes">
+      <h2>Clientes</h2>
+      <ul id="lista-clientes"></ul>
+    </section>
+
+    <section id="relatorios">
+      <h2>Relatórios</h2>
+      <p>Total de agendamentos: <span id="total-agendamentos">0</span></p>
+      <p>Receita total: R$ <span id="receita-total">0.00</span></p>
+    </section>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>
